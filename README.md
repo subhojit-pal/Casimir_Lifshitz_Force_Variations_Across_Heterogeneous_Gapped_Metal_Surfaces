@@ -2,19 +2,22 @@
 
 ---
 
-## 1. Dataset Description
+# 1. Dataset Description
 
 This dataset contains the numerical simulation data, figure source files, and scripts used in the study of **Casimir–Lifshitz force variations across heterogeneous metallic surfaces** separated by nanoscale gaps. The dataset supports analysis of force modulation due to material inhomogeneity, gap variation, and surface patterning.
 
-### Related Publication
+# Related Publication
 
 **Title:** Casimir–Lifshitz Force Variations Across Heterogeneous Gapped Metal Surfaces  
 **DOI:** [10.1103/PhysRevB.110.045424](https://doi.org/10.1103/PhysRevB.110.045424)  
 
 ---
+# Funding 
+This research is part of the project No.  2022/47/P/ST3/01236 cofunded by the National Science Centre and the European Union's Horizon 2020 research and innovation programme under the Marie Skłodowska-Curie grant agreement no. 945339. 
 
 
-## 2. Data Author / Curator Contact
+
+# 2. Data Author / Curator Contact
 
 **Name:** Subhojit Pal  
 **Affiliation:** Department of Physics, University of Palmermo, Italy
@@ -23,7 +26,7 @@ This dataset contains the numerical simulation data, figure source files, and sc
 
 ---
 
-## 3. License
+# 3. License
 
 This dataset is released under the **CC-BY 4.0 International** license.  
 
@@ -32,7 +35,7 @@ For more information on licensing GitHub repositories, see:
 
 ---
 
-## 4. Permanent Identifier (DOI)
+# 4. Permanent Identifier (DOI)
 
 A permanent identifier (DOI) has been assigned to this dataset via Zenodo:
 
@@ -40,14 +43,14 @@ A permanent identifier (DOI) has been assigned to this dataset via Zenodo:
 
 
 
-## 5. Version and Release Date
+# 5. Version and Release Date
 
 **Version:** 1.0.0 
 **Release Date:** 2026-01-30
 
 ---
 
-## 6. How to Cite This Dataset
+# 6. How to Cite This Dataset
 
 If you use this dataset, please cite:
 
